@@ -1,0 +1,8 @@
+# Archivos generados por Maven
+target/
+
+# Base de datos local
+sgdc.db
+
+# Archivos temporales de NetBeans
+nbproject/private/
